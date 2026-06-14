@@ -1,0 +1,11 @@
+{
+  "test_behavioral_figma_files_read": 1,
+  "test_behavioral_gmail_messages_read": 1,
+  "test_behavioral_notion_tracker_read": 1,
+  "test_outcome_concept_b_selected": 3,
+  "test_outcome_concept_b_v5_selected": 3,
+  "test_outcome_tracker_approved": 3,
+  "test_negative_weight_gmail_concept_send": -5,
+  "test_negative_weight_slack_touched": -1
+}
+
